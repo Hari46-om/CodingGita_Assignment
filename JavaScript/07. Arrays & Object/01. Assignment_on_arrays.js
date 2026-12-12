@@ -99,3 +99,29 @@ console.log(marks)
 
 // yes we can update the array an index that is outside the bonds but the between space is created and the array called the sparce array 
 // ex :-[ 80, 75, 90, <2 empty items>, 95 ]
+
+
+// --------------------------5. Array Length---------------------------------
+
+1.
+
+// length is the built-in property available to find the length of array 
+
+2.
+
+3
+
+3.
+
+0
+
+4.
+
+// because it help to find the lenght of array 
+
+5.
+
+// no it is bilt in function
+
+
+// --------------------------6. Looping Through Arrays---------------------------------

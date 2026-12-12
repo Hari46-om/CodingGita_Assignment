@@ -52,11 +52,10 @@ const { color } = require("framer-motion")
 
 // --------------------------3. Accessing Values in an Array---------------------------------
 
-
 1.
 
-let a=[1,2,3,4,5]
-console.log(a[85])
+// let a=[1,2,3,4,5]
+// console.log(a[85])
 
 2.
 
@@ -73,3 +72,30 @@ console.log(a[85])
 5.
 
 // console.log(color[0])
+
+// --------------------------4. Updating Values---------------------------------
+
+1.
+
+// let a=[1,2,3,4]
+// a[2]=54
+// console.log(a)
+
+2.
+
+var marks=[80,75,90]
+marks[5]=95
+console.log(marks)
+
+3.
+
+// [ 80, 95, 90 ]
+
+4.
+
+// flase
+
+5.
+
+// yes we can update the array an index that is outside the bonds but the between space is created and the array called the sparce array 
+// ex :-[ 80, 75, 90, <2 empty items>, 95 ]

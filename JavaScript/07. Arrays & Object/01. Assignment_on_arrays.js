@@ -1,4 +1,4 @@
-const { color } = require("framer-motion")
+const { error } = require("console")
 
 // --------------------------1. What Is an Array?--------------------------------
 1.
@@ -83,9 +83,9 @@ const { color } = require("framer-motion")
 
 2.
 
-var marks=[80,75,90]
-marks[5]=95
-console.log(marks)
+// var marks=[80,75,90]
+// marks[5]=95
+// console.log(marks)
 
 3.
 
@@ -125,3 +125,47 @@ console.log(marks)
 
 
 // --------------------------6. Looping Through Arrays---------------------------------
+
+
+1. 
+
+// there are two type of loops for iterating PassThrough an array are:
+// -for loop
+// -while loop
+// -for of loop
+
+2.
+
+// a.lenght-1
+
+3.
+
+// at end of loop 
+
+4.
+
+// let students=["Jenil", "Mahir", "Priyesha", "Yashvi"];
+// for(let i=0;i<students.length;i++){
+//     console.log(students[i])
+// }
+
+
+5.
+
+// it was out of range and it give nan 
+
+6.
+
+// let subjects=["math","eng","hindi","science"]
+// for(let subject of subjects){
+//     console.log(subject)
+// }
+
+7.
+
+// it make it eaysier to extract all item of array without and condition 
+
+8.
+
+// it will give ReferenceError and ) is also give error SyntaxError
+

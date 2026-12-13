@@ -146,7 +146,7 @@ const { error } = require("console")
 
 // let students=["Jenil", "Mahir", "Priyesha", "Yashvi"];
 // for(let i=0;i<students.length;i++){
-//     console.log(students[i])
+    //     console.log(students[i])
 // }
 
 
@@ -168,4 +168,31 @@ const { error } = require("console")
 8.
 
 // it will give ReferenceError and ) is also give error SyntaxError
+
+
+// --------------------------7. Adding Elements to Arrays---------------------------------
+
+1.
+
+// push() method 
+
+2.
+
+// unshift() method 
+
+3.
+
+// let nums=[1,2,3]
+// nums.push(4)
+// console.log(nums)
+
+4.
+
+let nums=[1,2,3]
+nums.unshift(0)
+console.log(nums)
+
+5.
+
+true
 

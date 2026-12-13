@@ -188,11 +188,36 @@ const { error } = require("console")
 
 4.
 
-let nums=[1,2,3]
-nums.unshift(0)
-console.log(nums)
+// let nums=[1,2,3]
+// nums.unshift(0)
+// console.log(nums)
 
 5.
 
-true
+// true
+
+// --------------------------8. Removing Elements---------------------------------
+
+1.
+
+// pop() method 
+
+2.
+
+// shift() method 
+
+3.
+
+// it will remove the last Element of array 
+// [100, 200, 300, 400]
+
+4.
+
+// it will remove the Element of array from start
+// [200, 300, 400, 500] 
+
+5.
+
+// modified the array 
+
 
